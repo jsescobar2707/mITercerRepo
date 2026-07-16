@@ -37,5 +37,5 @@ def get_warriors_got():
 
 @app.get("/warriorsBaki")
 def get_warriors_Baki():
-    rows = ["Baki Hanma", "Yuhiro Hanma", "Jack Hanma", "Pickle", "Katsumi Orochi", "Doppo Orochi", "Kaoru Hanayama", "Musashi Miyamoto"]
+    rows = ["Baki Hanma", "Yuhiro Hanma", "Jack Hanma", "Pickle", "Katsumi Orochi", "Doppo Orochi", "Kaoru Hanayama", "Musashi Miyamoto","Biscuit Oliva"]
     return rows
